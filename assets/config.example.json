@@ -1,0 +1,42 @@
+{
+  "_comment": "配置样例：image 字段须替换为用户提供的真实图片绝对路径；landscape 留空时按 EXIF 校正后的真实宽高比 > 1.2 自动判定；year 为展览／画册年份，显示在扉页标题下方。",
+  "title_fr": "BIOGRAPHIE DE M. CHEN JUN",
+  "name_fr": "CHEN Jun",
+  "name_zh": "陈军",
+  "section_fr": "ŒUVRES REPRÉSENTATIVES",
+  "section_zh": "代表作品",
+  "year": "2027",
+  "portrait": {
+    "image": "<作者照片绝对路径>",
+    "caption_fr": "Portrait de CHEN Jun"
+  },
+  "bio_docx": "<中文简历 docx 绝对路径，可选；也可用 bio_paragraphs 数组直接给正文>",
+  "bio_paragraphs": [
+    "CHEN Jun (1960-), artiste de peinture à l'encre de Chine, membre de l'Association des artistes chinois.",
+    [
+      {"text": "Son œuvre "},
+      {"text": "Lotus zen", "italic": true},
+      {"text": " a été acquise par le Musée national de Chine."}
+    ]
+  ],
+  "works": [
+    {
+      "image": "<作品 01 绝对路径>",
+      "fr": "Le vent dans les pins permet d'entendre la pluie",
+      "zh": "松风可听雨"
+    },
+    {
+      "image": "<作品 02 绝对路径>",
+      "fr": "Le grand son est imperceptible",
+      "zh": "大音希声",
+      "medium": "Encre de Chine 69 × 69 cm"
+    },
+    {
+      "image": "<作品 03 绝对路径>",
+      "fr": "Pic nuageux de la vallée secrète",
+      "zh": "幽谷云峰图",
+      "medium": "Peinture aux couleurs éclaboussées 180 × 600 cm",
+      "landscape": true
+    }
+  ]
+}
